@@ -23,4 +23,4 @@ Before committing to paid access, we strongly recommend that you test the build 
 ## Fine-Tuning Your Transport Tracking
 
 Keep your display settings tidy by adjusting the maximum render distance so you only track vehicles that are relevant to your immediate rotation path. Avoid cluttering your screen with distant transports that you cannot reach in time, and focus purely on nearby cars and bikes. Taking a moment to adjust these preferences before dropping in will keep your tactical view clean and help you secure transport faster than opposing squads.
-                                     
+                                      
